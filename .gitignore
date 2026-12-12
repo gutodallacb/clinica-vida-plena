@@ -1,0 +1,39 @@
+# .NET
+**/bin/
+**/obj/
+.vs/
+*.user
+*.suo
+
+# React
+**/node_modules/
+**/dist/
+**/.vite/
+/package-lock.json
+
+# Seguranca
+**/appsettings*.json
+**/.env
+**/.env.*
+**/secrets.json
+*.pfx
+*.pem
+*.key
+
+# Backups
+**/backup*/
+*.bak
+*.log
+*.zip
+*.ps1
+
+# Banco de dados
+*.db
+*.sqlite
+*.dump
+*.sql
+*.csv
+
+# Sistema operacional
+Thumbs.db
+.DS_Store
