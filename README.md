@@ -1,124 +1,79 @@
-\# Clínica Vida Plena
+# Clínica Vida Plena
 
+Sistema de gerenciamento de consultas desenvolvido durante o curso de Análise e Desenvolvimento de Sistemas da UNIASSELVI.
 
+O projeto surgiu a partir de um estudo de caso de uma clínica com quatro unidades que precisava melhorar a organização dos atendimentos, evitar conflitos de horários e centralizar as informações dos pacientes.
 
-Sistema web para gerenciamento de consultas e atendimentos clínicos, desenvolvido como projeto acadêmico do curso de Análise e Desenvolvimento de Sistemas da UNIASSELVI.
+## Funcionalidades
 
+- Login e controle de acesso por perfil de usuário.
+- Cadastro de pacientes, profissionais e unidades.
+- Gerenciamento de usuários.
+- Configuração dos horários de atendimento.
+- Agendamento, reagendamento e cancelamento de consultas.
+- Controle de conflitos de horários.
+- Acompanhamento da situação das consultas.
+- Dashboard com indicadores de atendimento.
+- Registro de auditoria das operações.
 
+## Tecnologias
 
-\## Objetivo
+### Back-end
 
+- C# e .NET 10
+- ASP.NET Core Web API
+- Entity Framework Core
+- PostgreSQL
+- JWT
+- Swagger
 
+### Front-end
 
-Centralizar os agendamentos das unidades da clínica, reduzindo conflitos de horários, organizando os cadastros e facilitando o acompanhamento dos atendimentos.
+- React
+- JavaScript
+- Vite
+- CSS
 
+## Estrutura do projeto
 
+O back-end foi dividido em quatro projetos para facilitar a organização e a manutenção do código.
 
-\## Tecnologias utilizadas
+- `ClinicaVidaPlena.Api` — Controllers e endpoints da API.
+- `ClinicaVidaPlena.Application` — Camada de aplicação.
+- `ClinicaVidaPlena.Domain` — Entidades e enums.
+- `ClinicaVidaPlena.Infrastructure` — Persistência e migrations.
+- `vida-plena-web` — Interface web desenvolvida em React.
 
+## Executando localmente
 
+Para executar o projeto, é necessário ter o .NET 10 SDK, Node.js e PostgreSQL instalados.
 
-\*\*Back-end\*\*
+As configurações do banco de dados e da autenticação devem ser realizadas localmente, pois as credenciais não fazem parte do repositório.
 
-\- C#
+Com o ambiente configurado, execute o back-end na raiz do projeto:
 
-\- .NET 10
+```bash
+dotnet run --project ClinicaVidaPlena.Api
+```
 
-\- ASP.NET Core Web API
+Para iniciar o front-end, abra outro terminal:
 
-\- Entity Framework Core
+```bash
+cd vida-plena-web
+npm install
+npm run dev
+```
 
-\- PostgreSQL
+## Considerações
 
-\- JWT
+O projeto foi desenvolvido com foco no aprendizado e na aplicação prática dos conhecimentos de desenvolvimento full-stack, desde a modelagem do banco de dados até a integração entre a API e a interface.
 
-\- Swagger
+A aplicação representa uma primeira versão funcional, com espaço para melhorias e novas funcionalidades.
 
+## Autor
 
+Gustavo Dalla Costa Bombassaro
 
-\*\*Front-end\*\*
+Análise e Desenvolvimento de Sistemas — UNIASSELVI
 
-\- React
-
-\- TypeScript
-
-\- Vite
-
-\- CSS
-
-
-
-\## Funcionalidades
-
-
-
-\- Autenticação e controle de acesso por perfil.
-
-\- Cadastro de pacientes, profissionais e unidades.
-
-\- Gerenciamento de usuários.
-
-\- Cadastro de disponibilidades.
-
-\- Agendamento e reagendamento de consultas.
-
-\- Confirmação e cancelamento de consultas.
-
-\- Prevenção de conflitos de horários.
-
-\- Dashboard de indicadores.
-
-\- Registro de auditoria.
-
-
-
-\## Arquitetura
-
-
-
-O back-end está organizado em quatro projetos:
-
-
-
-\- Api
-
-\- Application
-
-\- Domain
-
-\- Infrastructure
-
-
-
-O front-end está localizado na pasta `vida-plena-web`.
-
-
-
-\## Execução local
-
-
-
-Requisitos: .NET 10 SDK, Node.js, npm e PostgreSQL.
-
-
-
-As configurações de conexão com o banco de dados e autenticação devem ser definidas localmente. As credenciais não são disponibilizadas neste repositório por questões de segurança.
-
-
-
-\## Sobre o projeto
-
-
-
-Projeto desenvolvido para a disciplina de Imersão Profissional: Implementação de uma Aplicação.
-
-
-
-\*\*Autor:\*\* Gustavo Dalla Costa Bombassaro  
-
-\*\*Instituição:\*\* UNIASSELVI  
-
-\*\*Curso:\*\* Análise e Desenvolvimento de Sistemas  
-
-\*\*Ano:\*\* 2026
-
+Imersão Profissional: Implementação de uma Aplicação — 2026
